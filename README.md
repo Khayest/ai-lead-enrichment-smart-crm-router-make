@@ -1,5 +1,7 @@
 # AI-Powered Lead Enrichment & Smart CRM Router (Make.com)
 
+https://github.com/user-attachments/assets/48f736b6-0b41-43d4-91b7-a27566220ff8
+
 A Make.com scenario that receives a new lead through a webhook, asks Google Gemini to score it **Hot / Warm / Cold** with a one-line reason, routes it by score, and logs it to Google Sheets. The webhook replies to the sender with the score.
 
 > **Portfolio / demo project.** Built on the Make free plan with sample leads. It is not client work and has not processed real customer data.
